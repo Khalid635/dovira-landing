@@ -694,9 +694,10 @@ footer{border-top:1px solid var(--line);padding:36px 0 44px;background:var(--sur
           <span class="rec-badge" hidden>Your OS</span>
           <div class="os-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.05 12.54c-.03-2.9 2.37-4.29 2.48-4.36-1.35-1.98-3.46-2.25-4.21-2.28-1.79-.18-3.5 1.06-4.4 1.06-.91 0-2.31-1.03-3.8-1-1.95.03-3.75 1.14-4.76 2.88-2.03 3.52-.52 8.74 1.46 11.6.97 1.4 2.12 2.97 3.63 2.91 1.46-.06 2.01-.94 3.77-.94s2.26.94 3.8.91c1.57-.02 2.57-1.42 3.53-2.83 1.11-1.62 1.57-3.19 1.6-3.27-.04-.02-3.07-1.18-3.1-4.68M14.16 4.06c.8-.97 1.34-2.32 1.19-3.66-1.15.05-2.55.77-3.38 1.74-.74.86-1.39 2.23-1.22 3.55 1.29.1 2.6-.65 3.41-1.63"/></svg></div>
           <h3>macOS</h3>
-          <p>Disk image for Intel Macs; Apple Silicon runs it via Rosetta 2. Unsigned — on first launch, right-click the app and choose Open (see Install).</p>
-          <a class="btn btn-primary" href="https://github.com/Khalid635/dovira/releases/tag/v1.3.1" target="_blank" rel="noopener">Download .dmg</a>
-          <p class="dl-meta">dovira-1.3.1.dmg · via GitHub Releases</p>
+          <p>Native disk images for Apple Silicon and Intel Macs. Open the .dmg, drag DOVIRA to Applications, done.</p>
+          <a class="btn btn-primary" href="https://github.com/Khalid635/dovira/releases" target="_blank" rel="noopener">Apple Silicon (.dmg)</a>
+          <a class="btn btn-ghost" href="https://github.com/Khalid635/dovira/releases" target="_blank" rel="noopener" style="margin-top:8px">Intel (.dmg)</a>
+          <p class="dl-meta">Apple Silicon + Intel · via GitHub Releases<br>Unsigned — প্রথমবার right-click → Open</p>
         </article>
         <article class="dl-card" data-os="linux">
           <span class="rec-badge" hidden>Your OS</span>
@@ -735,7 +736,7 @@ footer{border-top:1px solid var(--line);padding:36px 0 44px;background:var(--sur
       </div>
       <div id="panel-mac" role="tabpanel" hidden>
         <div class="steps">
-          <div class="step"><div class="step-num" aria-hidden="true">1</div><h3>Download the .dmg</h3><p>Get <code>dovira-1.3.1.dmg</code> from GitHub Releases and open it.</p></div>
+          <div class="step"><div class="step-num" aria-hidden="true">1</div><h3>Download the .dmg</h3><p>Get the Apple Silicon or Intel <code>.dmg</code> from GitHub Releases and open it.</p></div>
           <div class="step"><div class="step-num" aria-hidden="true">2</div><h3>Drag to Applications</h3><p>Drag DOVIRA into your Applications folder, like any Mac app.</p></div>
           <div class="step"><div class="step-num" aria-hidden="true">3</div><h3>First launch: right-click → Open</h3><p>The dmg is unsigned (no paid Apple Developer account), so Gatekeeper blocks a normal double-click the first time. <strong>Right-click the app → Open</strong> — after that it opens normally. Terminal alternative: <code>xattr -d com.apple.quarantine /Applications/dovira.app</code></p></div>
         </div>
