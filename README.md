@@ -18,4 +18,4 @@ python -m http.server 8000
 
 Deployed on Vercel from this repository; pushing to `main` publishes the update.
 
-Download buttons link to the [DOVIRA GitHub Releases](https://github.com/Khalid635/dovira/releases) page (latest pre-release first) rather than a pinned version, so the page stays correct across releases.
+Download buttons link to the [DOVIRA GitHub Releases](https://github.com/Khalid635/dovira/releases) page (latest release first) rather than a pinned version, so the page stays correct across releases.
